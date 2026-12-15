@@ -1,5 +1,5 @@
 import { Mail } from 'lucide-react';
-import { SiGithub } from 'react-icons/si';
+import { SiGithub, SiWhatsapp } from 'react-icons/si';
 import { Link } from 'react-router';
 import { Reveal } from '../motion/Reveal';
 
@@ -12,6 +12,8 @@ const navItems = [
 
 const CONTACT_EMAIL = 'hirorimskayombo@gmail.com';
 const GITHUB_URL = 'https://github.com/kayombo-falcom';
+const WHATSAPP_DISPLAY = '+255 685 927 451';
+const WHATSAPP_URL = 'https://wa.me/255685927451';
 
 export function Footer() {
   return (
@@ -62,6 +64,14 @@ export function Footer() {
               >
                 {CONTACT_EMAIL}
               </a>
+              <a
+                href={WHATSAPP_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="mt-2 block text-sm text-muted-foreground transition-colors duration-300 hover:text-foreground"
+              >
+                WhatsApp: {WHATSAPP_DISPLAY}
+              </a>
               <p className="mt-4 text-sm leading-7 text-muted-foreground">
                 Open to freelance work and collaboration on network, billing and civic-tech projects.
               </p>
@@ -89,6 +99,15 @@ export function Footer() {
               className="flex h-9 w-9 items-center justify-center rounded-full border border-border text-muted-foreground transition-colors duration-300 hover:border-primary/30 hover:text-foreground"
             >
               <SiGithub className="h-4 w-4" />
+            </a>
+            <a
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="WhatsApp"
+              className="flex h-9 w-9 items-center justify-center rounded-full border border-border text-muted-foreground transition-colors duration-300 hover:border-primary/30 hover:text-foreground"
+            >
+              <SiWhatsapp className="h-4 w-4" />
             </a>
           </div>
         </div>
