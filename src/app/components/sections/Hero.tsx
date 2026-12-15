@@ -9,12 +9,14 @@ import { Button } from '../ui/button';
 import { toneClasses } from '../../lib/tone';
 
 const focusAreas = [
-  { label: 'React', tone: 'primary' },
-  { label: 'TypeScript', tone: 'secondary' },
-  { label: 'Next.js', tone: 'accent' },
-  { label: 'Django', tone: 'primary' },
-  { label: 'Tailwind CSS', tone: 'secondary' },
-  { label: 'Figma', tone: 'accent' },
+  { label: 'Next.js', tone: 'primary' },
+  { label: 'NestJS', tone: 'secondary' },
+  { label: 'Django REST', tone: 'accent' },
+  { label: 'PostgreSQL', tone: 'primary' },
+  { label: 'Docker', tone: 'secondary' },
+  { label: 'MikroTik', tone: 'accent' },
+  { label: 'Flutter', tone: 'primary' },
+  { label: 'Figma', tone: 'secondary' },
 ] as const;
 
 export function Hero() {
@@ -34,14 +36,14 @@ export function Hero() {
 
           <Reveal delay={0.14}>
             <h2 className="mt-5 max-w-3xl text-xl leading-tight font-light text-muted-foreground md:text-3xl">
-              Software Developer &amp; Graphic Designer
+              Full-Stack Developer &amp; Graphic Designer
             </h2>
           </Reveal>
 
           <Reveal delay={0.2}>
             <p className="mt-6 max-w-xl text-base leading-8 text-muted-foreground md:text-lg">
-              I build responsive web apps and clean digital experiences, backed by UI/UX and
-              graphic design.
+              I build network, billing and civic-tech systems, from the router to the UI, backed
+              by clean UI/UX and graphic design.
             </p>
           </Reveal>
 

@@ -1,6 +1,6 @@
 # Hirorims Kayombo — Portfolio
 
-Personal portfolio site for Hirorims Kayombo, Software Developer & Graphic Designer. A single-page-app style blog/portfolio with a public site (Home, About, Projects, Reach Me) plus a small private admin panel for managing content.
+Personal portfolio site for Hirorims Kayombo, Full-Stack Developer & Graphic Designer. A single-page-app style blog/portfolio with a public site (Home, About, Projects, Reach Me) plus a small private admin panel for managing content.
 
 ## Tech Stack
 

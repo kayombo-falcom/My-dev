@@ -4,6 +4,7 @@ import { Hero } from '../../components/sections/Hero';
 import { Reveal, RevealGroup, RevealItem } from '../../components/motion/Reveal';
 import { Badge } from '../../components/ui/badge';
 import { Button } from '../../components/ui/button';
+import { ProjectImage } from '../../components/sections/ProjectCard';
 import { developmentProjects, getProjectTags } from '../../data/projects';
 import { toneClasses } from '../../lib/tone';
 import graphicDesignPreview from '../../../assets/posters/hy-sep26-1b.jpg';
@@ -23,7 +24,7 @@ function FeaturedCard({
   tagToneClass,
 }: {
   href: string;
-  image: string;
+  image?: string;
   imageAlt: string;
   imageBackground?: 'white';
   label: string;
@@ -33,27 +34,9 @@ function FeaturedCard({
   tags: string[];
   tagToneClass: string;
 }) {
-  const isWhiteBackground = imageBackground === 'white';
-
   return (
     <Link to={href} className="project-card group">
-      <div className={`relative aspect-video overflow-hidden ${isWhiteBackground ? 'bg-white' : 'bg-muted'}`}>
-        {!isWhiteBackground && (
-          <img
-            src={image}
-            alt=""
-            aria-hidden="true"
-            className="absolute inset-0 h-full w-full scale-110 object-cover opacity-60 blur-2xl"
-          />
-        )}
-        <img
-          src={image}
-          alt={imageAlt}
-          className={`relative h-full w-full object-contain transition-transform duration-500 group-hover:scale-110 ${
-            isWhiteBackground ? 'p-10' : ''
-          }`}
-        />
-      </div>
+      <ProjectImage image={image} title={imageAlt} imageBackground={imageBackground} />
       <div className="p-6">
         <p className={`text-xs font-semibold uppercase tracking-[0.2em] ${labelToneClass}`}>{label}</p>
         <h3 className="mt-2 text-2xl">{title}</h3>

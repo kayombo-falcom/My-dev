@@ -23,9 +23,10 @@ const contactMethods = [
 ];
 
 const services = [
-  { label: 'Product UI', tone: 'primary' },
-  { label: 'Portfolio Sites', tone: 'secondary' },
-  { label: 'Design-to-Code', tone: 'accent' },
+  { label: 'Network & Billing Systems', tone: 'primary' },
+  { label: 'Civic Tech', tone: 'secondary' },
+  { label: 'Full-Stack Web Apps', tone: 'accent' },
+  { label: 'Design-to-Code', tone: 'primary' },
 ] as const;
 
 export function Contact() {
@@ -39,8 +40,8 @@ export function Contact() {
               <div>
                 <h2 className="text-4xl font-semibold text-foreground md:text-5xl">Reach Me</h2>
                 <p className="mt-5 text-lg leading-8 text-muted-foreground">
-                  Have a product, brand refresh, or portfolio project in mind? Here's how to get
-                  in touch.
+                  Open to freelance work and collaboration on network, billing and civic-tech
+                  projects, as well as web apps and brand design. Here's how to get in touch.
                 </p>
                 <div className="mt-5 flex flex-wrap gap-2">
                   {services.map(({ label, tone }) => (

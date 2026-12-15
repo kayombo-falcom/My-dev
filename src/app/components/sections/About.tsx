@@ -8,21 +8,29 @@ import {
 } from 'lucide-react';
 import type { IconType } from 'react-icons';
 import {
+  SiDart,
   SiDocker,
   SiDjango,
   SiFigma,
+  SiFlutter,
   SiGit,
   SiGithub,
   SiJavascript,
+  SiMikrotik,
   SiNestjs,
+  SiNetlify,
   SiNextdotjs,
   SiPostgresql,
   SiPython,
   SiReact,
+  SiRedis,
+  SiShadcnui,
+  SiSqlite,
   SiTailwindcss,
   SiTypescript,
+  SiWireguard,
 } from 'react-icons/si';
-import { TbApi } from 'react-icons/tb';
+import { TbApi, TbRouter } from 'react-icons/tb';
 import { Reveal, RevealGroup, RevealItem } from '../motion/Reveal';
 import { toneClasses, type Tone } from '../../lib/tone';
 
@@ -61,9 +69,19 @@ const skills = [
       'Translating designs into clean, interactive, and user-friendly interfaces.',
   },
   {
-    title: 'Backend Integration',
+    title: 'Backend & API Development',
     description:
-      'Connecting application logic, data, and APIs to deliver reliable functionality.',
+      'Designing REST APIs with Django REST Framework and NestJS, with JWT auth, PostgreSQL and Redis.',
+  },
+  {
+    title: 'Network & Billing Systems',
+    description:
+      'Building hotspot billing and LAN monitoring tools on MikroTik, FreeRADIUS and WireGuard, with mobile-money payments.',
+  },
+  {
+    title: 'Desktop Apps',
+    description:
+      'Shipping Windows desktop apps with Flutter, fluent_ui and media_kit.',
   },
   {
     title: 'UI/UX Design Thinking',
@@ -110,6 +128,21 @@ const tools = [
     description: 'Manages structured application data through a reliable relational database.',
     icon: SiPostgresql,
   },
+  { name: 'Redis', description: 'Caching, sessions and fast queues for backend services.', icon: SiRedis },
+  {
+    name: 'MikroTik',
+    description: 'Router configuration and hotspot management for Wi-Fi billing systems.',
+    icon: SiMikrotik,
+  },
+  {
+    name: 'FreeRADIUS',
+    description: 'Authentication and accounting for hotspot users and internet packages.',
+    icon: TbRouter,
+  },
+  { name: 'WireGuard', description: 'Secure VPN tunnels between servers and network sites.', icon: SiWireguard },
+  { name: 'Flutter', description: 'Cross-platform framework used for Windows desktop apps.', icon: SiFlutter },
+  { name: 'Dart', description: 'Language behind the Flutter desktop apps.', icon: SiDart },
+  { name: 'SQLite', description: 'Lightweight local storage for desktop applications.', icon: SiSqlite },
   { name: 'React', description: 'Builds interactive, component-based user interfaces.', icon: SiReact },
   {
     name: 'JavaScript',
@@ -126,6 +159,8 @@ const tools = [
     description: 'Enables fast, consistent styling across the interface.',
     icon: SiTailwindcss,
   },
+  { name: 'shadcn/ui', description: 'Accessible UI components for dashboards and admin panels.', icon: SiShadcnui },
+  { name: 'Netlify', description: 'Hosting and continuous deployment for frontend sites.', icon: SiNetlify },
   {
     name: 'Figma',
     description: 'Used for interface planning, wireframes, and design collaboration.',
@@ -275,7 +310,8 @@ export function About() {
               <div>
                 <h2 className="text-4xl font-semibold text-foreground md:text-5xl">About Me</h2>
                 <p className="mt-5 text-base leading-8 text-muted-foreground md:text-lg">
-                  Software Developer focused on building reliable, user-friendly digital solutions.
+                  Full-stack developer and graphic designer building network, billing and civic-tech
+                  systems, from the router to the UI.
                 </p>
                 <p className="mt-4 text-base leading-8 text-muted-foreground md:text-lg">
                   I combine development, design, and security awareness to deliver applications

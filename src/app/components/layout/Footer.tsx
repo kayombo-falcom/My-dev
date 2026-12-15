@@ -29,8 +29,8 @@ export function Footer() {
                 </span>
               </Link>
               <p className="mt-4 max-w-sm text-sm leading-7 text-muted-foreground">
-                Software Developer &amp; Graphic Designer building reliable digital solutions with
-                a focus on clean design and secure engineering.
+                Full-stack developer &amp; graphic designer building network, billing and civic-tech
+                systems, from the router to the UI.
               </p>
             </div>
 
@@ -63,7 +63,7 @@ export function Footer() {
                 {CONTACT_EMAIL}
               </a>
               <p className="mt-4 text-sm leading-7 text-muted-foreground">
-                Available for select freelance and collaboration opportunities.
+                Open to freelance work and collaboration on network, billing and civic-tech projects.
               </p>
             </div>
           </div>
