@@ -1,5 +1,8 @@
 import portfolioPreview from '../../assets/portfolio-preview.jpg';
-import netwatchLogo from '../../assets/netwatch-logo.png';
+import netwatchLogo from '../../assets/netwatch-logo-horizontal.png';
+import kaycastLogo from '../../assets/kaycast-logo.png';
+import wajibikaPreview from '../../assets/wajibika-preview.jpg';
+import kayflixIcon from '../../assets/kayflix-icon.png';
 
 export type DevProject = {
   id: number;
@@ -66,6 +69,7 @@ export const developmentProjects: DevProject[] = [
     title: 'Wajibika Kidigitali',
     description:
       'AI civic assistant demo that explains public budgets, CAG audits and anti-corruption information in Kiswahili and English, over web, WhatsApp, USSD and SMS.',
+    image: wajibikaPreview,
     tech: ['HTML', 'JavaScript', 'Civic Tech'],
     demo: 'https://kayombo-falcom.github.io/wajibika-kidigitali-AI-demo/',
     github: 'https://github.com/kayombo-falcom/wajibika-kidigitali-AI-demo',
@@ -76,8 +80,21 @@ export const developmentProjects: DevProject[] = [
     title: 'KayCast',
     description:
       'Windows desktop app for live TV from around the world: browse channels by country, with a live player that falls back automatically between streams.',
+    image: kaycastLogo,
+    imageBackground: 'white',
     tech: ['Flutter', 'Dart', 'media_kit', 'SQLite'],
     github: 'https://github.com/kayombo-falcom/kaycast',
+  },
+  {
+    id: 6,
+    category: 'development',
+    title: 'KayFlix',
+    description:
+      'Windows app to search, download and stream free public-domain movies: watch while it downloads, queue several downloads, and inspect any torrent with a built-in risk report.',
+    image: kayflixIcon,
+    imageBackground: 'white',
+    tech: ['Flutter', 'Dart', 'libtorrent', 'media_kit'],
+    isPrivate: true,
   },
   {
     id: 5,
