@@ -8,8 +8,10 @@
       <script>
         (function () {
           try {
-            var stored = localStorage.getItem('theme');
-            if (stored === 'dark') {
+            // Saved choice first, otherwise the system theme (avoids a flash of the wrong theme).
+            var stored = localStorage.getItem('theme-preference');
+            var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (stored === 'dark' || (stored !== 'light' && systemDark)) {
               document.documentElement.classList.add('dark');
             }
           } catch (e) {}

@@ -8,21 +8,40 @@ import {
 } from 'lucide-react';
 import type { IconType } from 'react-icons';
 import {
-  SiDocker,
+  SiDart,
   SiDjango,
+  SiDocker,
   SiFigma,
+  SiFlutter,
   SiGit,
   SiGithub,
+  SiGithubactions,
   SiJavascript,
+  SiJsonwebtokens,
+  SiMikrotik,
   SiNestjs,
+  SiNetlify,
   SiNextdotjs,
   SiPostgresql,
   SiPython,
   SiReact,
+  SiRedis,
+  SiShadcnui,
+  SiSqlite,
   SiTailwindcss,
   SiTypescript,
+  SiVite,
+  SiWireguard,
 } from 'react-icons/si';
-import { TbApi } from 'react-icons/tb';
+import {
+  TbApi,
+  TbBrandAdobeIllustrator,
+  TbBrandAdobePhotoshop,
+  TbBrandVisualStudio,
+  TbBrandVscode,
+  TbBrandWindows,
+  TbRouter,
+} from 'react-icons/tb';
 import { Reveal, RevealGroup, RevealItem } from '../motion/Reveal';
 import { toneClasses, type Tone } from '../../lib/tone';
 
@@ -49,95 +68,146 @@ const certificates = [
   'Certificate of Customer Focus',
 ];
 
-const skills = [
+const skillGroups: Array<{ title: string; tone: Tone; skills: string[] }> = [
   {
-    title: 'Responsive Web Development',
-    description:
-      'Building websites and interfaces that perform reliably across desktop, tablet, and mobile devices.',
+    title: 'Frontend Development',
+    tone: 'primary',
+    skills: [
+      'Responsive web apps with React and Next.js',
+      'Type-safe components with TypeScript',
+      'Design systems with Tailwind CSS and shadcn/ui',
+      'Live dashboards for real-time data',
+      'Scroll and page animations with Motion',
+    ],
   },
   {
-    title: 'Frontend Implementation',
-    description:
-      'Translating designs into clean, interactive, and user-friendly interfaces.',
+    title: 'Backend & APIs',
+    tone: 'secondary',
+    skills: [
+      'REST APIs with Django REST Framework',
+      'Server-side apps with NestJS',
+      'JWT authentication and role-based access',
+      'PostgreSQL schema design and queries',
+      'Caching and sessions with Redis',
+    ],
   },
   {
-    title: 'Backend Integration',
-    description:
-      'Connecting application logic, data, and APIs to deliver reliable functionality.',
+    title: 'Networking & Billing Systems',
+    tone: 'accent',
+    skills: [
+      'MikroTik router and hotspot configuration',
+      'FreeRADIUS authentication and accounting',
+      'WireGuard VPN tunnels between sites',
+      'LAN device discovery and OS detection (nmap)',
+      'Mobile-money payment integration',
+    ],
   },
   {
-    title: 'UI/UX Design Thinking',
-    description:
-      'Structuring interfaces around clarity and usability to improve the overall user experience.',
+    title: 'DevOps & Deployment',
+    tone: 'primary',
+    skills: [
+      'Containerising apps with Docker',
+      'CI/CD pipelines with GitHub Actions',
+      'Frontend hosting and deploys on Netlify',
+      'Git branching and collaboration on GitHub',
+    ],
   },
   {
-    title: 'Graphic & Brand Design',
-    description:
-      'Creating logos, posters, and branding assets that communicate clearly and consistently.',
+    title: 'Desktop Apps',
+    tone: 'secondary',
+    skills: [
+      'Windows desktop apps with Flutter and fluent_ui',
+      'Video and live-stream playback with media_kit',
+      'Local data storage with SQLite',
+      'Torrent-based streaming with libtorrent',
+    ],
   },
   {
-    title: 'Security Awareness',
-    description:
-      'Educating users on safer online behavior through clear, practical guidance.',
+    title: 'Graphic & UI/UX Design',
+    tone: 'accent',
+    skills: [
+      'Logos and brand identity',
+      'Posters, banners and social media graphics',
+      'Wireframes and prototypes in Figma',
+      'Photo editing in Photoshop, vector art in Illustrator',
+    ],
+  },
+  {
+    title: 'Security',
+    tone: 'primary',
+    skills: [
+      'Cyber security foundations (BSc)',
+      'Secure authentication and access control',
+      'Security awareness training for users',
+    ],
   },
 ];
 
-const tools = [
-  { name: 'Python', description: 'Applied for backend logic, scripting, and automation tasks.', icon: SiPython },
+type Tool = { name: string; description: string; icon: IconType };
+
+const toolGroups: Array<{ title: string; tools: Tool[] }> = [
   {
-    name: 'Django',
-    description: 'Framework for building structured, secure, and maintainable web applications.',
-    icon: SiDjango,
-  },
-  { name: 'DRF', description: 'Builds clear, scalable REST APIs on top of Django.', icon: TbApi },
-  {
-    name: 'Docker',
-    description: 'Packages applications consistently across development and deployment environments.',
-    icon: SiDocker,
-  },
-  {
-    name: 'Next.js',
-    description: 'Builds fast React applications with modern routing and rendering.',
-    icon: SiNextdotjs,
+    title: 'Frontend',
+    tools: [
+      { name: 'TypeScript', description: 'Adds structure and type safety to modern JavaScript applications.', icon: SiTypescript },
+      { name: 'JavaScript', description: 'Core language for interactive and dynamic web functionality.', icon: SiJavascript },
+      { name: 'React', description: 'Builds interactive, component-based user interfaces.', icon: SiReact },
+      { name: 'Next.js', description: 'Builds fast React applications with modern routing and rendering.', icon: SiNextdotjs },
+      { name: 'Tailwind CSS', description: 'Enables fast, consistent styling across the interface.', icon: SiTailwindcss },
+      { name: 'shadcn/ui', description: 'Accessible UI components for dashboards and admin panels.', icon: SiShadcnui },
+      { name: 'Vite', description: 'Fast dev server and build tool for React projects.', icon: SiVite },
+    ],
   },
   {
-    name: 'NestJS',
-    description: 'Builds scalable, well-structured server-side Node.js applications.',
-    icon: SiNestjs,
+    title: 'Backend',
+    tools: [
+      { name: 'NestJS', description: 'Builds scalable, well-structured server-side Node.js applications.', icon: SiNestjs },
+      { name: 'Python', description: 'Applied for backend logic, scripting, and automation tasks.', icon: SiPython },
+      { name: 'Django', description: 'Framework for building structured, secure, and maintainable web applications.', icon: SiDjango },
+      { name: 'DRF', description: 'Builds clear, scalable REST APIs on top of Django.', icon: TbApi },
+      { name: 'JWT', description: 'Token-based authentication for APIs and dashboards.', icon: SiJsonwebtokens },
+      { name: 'PostgreSQL', description: 'Manages structured application data through a reliable relational database.', icon: SiPostgresql },
+      { name: 'Redis', description: 'Caching, sessions and fast queues for backend services.', icon: SiRedis },
+    ],
   },
   {
-    name: 'PostgreSQL',
-    description: 'Manages structured application data through a reliable relational database.',
-    icon: SiPostgresql,
-  },
-  { name: 'React', description: 'Builds interactive, component-based user interfaces.', icon: SiReact },
-  {
-    name: 'JavaScript',
-    description: 'Core language for interactive and dynamic web functionality.',
-    icon: SiJavascript,
-  },
-  {
-    name: 'TypeScript',
-    description: 'Adds structure and type safety to modern JavaScript applications.',
-    icon: SiTypescript,
+    title: 'Networking & DevOps',
+    tools: [
+      { name: 'Docker', description: 'Packages applications consistently across development and deployment environments.', icon: SiDocker },
+      { name: 'MikroTik', description: 'Router configuration and hotspot management for Wi-Fi billing systems.', icon: SiMikrotik },
+      { name: 'FreeRADIUS', description: 'Authentication and accounting for hotspot users and internet packages.', icon: TbRouter },
+      { name: 'WireGuard', description: 'Secure VPN tunnels between servers and network sites.', icon: SiWireguard },
+      { name: 'Netlify', description: 'Hosting and continuous deployment for frontend sites.', icon: SiNetlify },
+      { name: 'GitHub Actions', description: 'Automates builds, tests and deployments on every push.', icon: SiGithubactions },
+    ],
   },
   {
-    name: 'Tailwind CSS',
-    description: 'Enables fast, consistent styling across the interface.',
-    icon: SiTailwindcss,
+    title: 'Design',
+    tools: [
+      { name: 'Figma', description: 'Used for interface planning, wireframes, and design collaboration.', icon: SiFigma },
+      { name: 'Photoshop', description: 'Photo editing, posters and social media graphics.', icon: TbBrandAdobePhotoshop },
+      { name: 'Illustrator', description: 'Vector logos, icons and brand assets.', icon: TbBrandAdobeIllustrator },
+    ],
   },
   {
-    name: 'Figma',
-    description: 'Used for interface planning, wireframes, and design collaboration.',
-    icon: SiFigma,
+    title: 'Desktop & Mobile',
+    tools: [
+      { name: 'Flutter', description: 'Cross-platform framework used for Windows desktop apps.', icon: SiFlutter },
+      { name: 'Dart', description: 'Language behind the Flutter desktop apps.', icon: SiDart },
+      { name: 'SQLite', description: 'Lightweight local storage for desktop applications.', icon: SiSqlite },
+      { name: 'Windows Desktop', description: 'Native-feeling Windows apps built with fluent_ui.', icon: TbBrandWindows },
+    ],
   },
-  { name: 'Git', description: 'Supports version control and structured project workflows.', icon: SiGit },
   {
-    name: 'GitHub',
-    description: 'Manages repositories, collaboration, and project delivery.',
-    icon: SiGithub,
+    title: 'Tools',
+    tools: [
+      { name: 'VS Code', description: 'Main editor for web, backend and Flutter work.', icon: TbBrandVscode },
+      { name: 'Visual Studio', description: 'IDE for Windows builds and native tooling.', icon: TbBrandVisualStudio },
+      { name: 'Git', description: 'Supports version control and structured project workflows.', icon: SiGit },
+      { name: 'GitHub', description: 'Manages repositories, collaboration, and project delivery.', icon: SiGithub },
+    ],
   },
-] satisfies Array<{ name: string; description: string; icon: IconType }>;
+];
 
 const experiences = [
   {
@@ -275,7 +345,8 @@ export function About() {
               <div>
                 <h2 className="text-4xl font-semibold text-foreground md:text-5xl">About Me</h2>
                 <p className="mt-5 text-base leading-8 text-muted-foreground md:text-lg">
-                  Software Developer focused on building reliable, user-friendly digital solutions.
+                  Full-stack developer and graphic designer building network, billing and civic-tech
+                  systems, from the router to the UI.
                 </p>
                 <p className="mt-4 text-base leading-8 text-muted-foreground md:text-lg">
                   I combine development, design, and security awareness to deliver applications
@@ -391,14 +462,23 @@ export function About() {
                   icon={Lightbulb}
                   tone="secondary"
                   title="Skills"
-                  description="Core abilities applied across development, design, and communication."
+                  description="What I can build and deliver, grouped by area."
                 />
 
-                <div className="mt-6 grid gap-4 sm:grid-cols-2">
-                  {skills.map(({ title, description }) => (
+                <div className="mt-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+                  {skillGroups.map(({ title, tone, skills }) => (
                     <div key={title} className="rounded-2xl border border-border bg-card/70 p-5">
-                      <h4 className="text-sm text-foreground">{title}</h4>
-                      <p className="mt-2 text-sm leading-6 text-muted-foreground">{description}</p>
+                      <h4 className={`inline-flex rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] ${toneClasses[tone]}`}>
+                        {title}
+                      </h4>
+                      <ul className="mt-4 space-y-2.5">
+                        {skills.map((skill) => (
+                          <li key={skill} className="flex gap-2.5 text-sm leading-6 text-muted-foreground">
+                            <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-primary/60" />
+                            {skill}
+                          </li>
+                        ))}
+                      </ul>
                     </div>
                   ))}
                 </div>
@@ -412,21 +492,30 @@ export function About() {
                 icon={Hammer}
                 tone="accent"
                 title="Tools"
-                description="Common tools and technologies used to design, build, and refine digital work."
+                description="Everything in my stack, grouped the same way as my GitHub profile."
               />
 
-              <RevealGroup className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
-                {tools.map(({ name, description, icon }) => (
-                  <ToolTile
-                    key={name}
-                    name={name}
-                    description={description}
-                    icon={icon}
-                    isActive={activeTool === name}
-                    onToggle={() => setActiveTool((prev) => (prev === name ? null : name))}
-                  />
+              <div className="mt-6 space-y-8">
+                {toolGroups.map(({ title, tools }) => (
+                  <div key={title}>
+                    <p className="text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground">
+                      {title}
+                    </p>
+                    <RevealGroup className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-7">
+                      {tools.map(({ name, description, icon }) => (
+                        <ToolTile
+                          key={name}
+                          name={name}
+                          description={description}
+                          icon={icon}
+                          isActive={activeTool === name}
+                          onToggle={() => setActiveTool((prev) => (prev === name ? null : name))}
+                        />
+                      ))}
+                    </RevealGroup>
+                  </div>
                 ))}
-              </RevealGroup>
+              </div>
             </article>
           </Reveal>
 

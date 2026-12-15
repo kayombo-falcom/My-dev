@@ -1,11 +1,13 @@
 import { Mail } from 'lucide-react';
-import { SiGithub } from 'react-icons/si';
+import { SiGithub, SiWhatsapp } from 'react-icons/si';
 import { Reveal, RevealGroup, RevealItem } from '../motion/Reveal';
 import { AvailabilityBadge } from '../ui/availability-badge';
 import { toneClasses } from '../../lib/tone';
 
 const CONTACT_EMAIL = 'hirorimskayombo@gmail.com';
 const GITHUB_URL = 'https://github.com/kayombo-falcom';
+const WHATSAPP_DISPLAY = '+255 685 927 451';
+const WHATSAPP_URL = 'https://wa.me/255685927451';
 
 const contactMethods = [
   {
@@ -20,12 +22,19 @@ const contactMethods = [
     value: 'github.com/kayombo-falcom',
     href: GITHUB_URL,
   },
+  {
+    icon: SiWhatsapp,
+    label: 'WhatsApp',
+    value: WHATSAPP_DISPLAY,
+    href: WHATSAPP_URL,
+  },
 ];
 
 const services = [
-  { label: 'Product UI', tone: 'primary' },
-  { label: 'Portfolio Sites', tone: 'secondary' },
-  { label: 'Design-to-Code', tone: 'accent' },
+  { label: 'Network & Billing Systems', tone: 'primary' },
+  { label: 'Civic Tech', tone: 'secondary' },
+  { label: 'Full-Stack Web Apps', tone: 'accent' },
+  { label: 'Design-to-Code', tone: 'primary' },
 ] as const;
 
 export function Contact() {
@@ -39,8 +48,8 @@ export function Contact() {
               <div>
                 <h2 className="text-4xl font-semibold text-foreground md:text-5xl">Reach Me</h2>
                 <p className="mt-5 text-lg leading-8 text-muted-foreground">
-                  Have a product, brand refresh, or portfolio project in mind? Here's how to get
-                  in touch.
+                  Open to freelance work and collaboration on network, billing and civic-tech
+                  projects, as well as web apps and brand design. Here's how to get in touch.
                 </p>
                 <div className="mt-5 flex flex-wrap gap-2">
                   {services.map(({ label, tone }) => (
@@ -57,7 +66,7 @@ export function Contact() {
           </div>
         </Reveal>
 
-        <RevealGroup className="mt-10 grid gap-6 sm:grid-cols-2">
+        <RevealGroup className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {contactMethods.map(({ icon: Icon, label, value, href }) => (
             <RevealItem key={label}>
               <a
@@ -84,7 +93,7 @@ export function Contact() {
           <div className="glass-panel flex flex-col items-center gap-3 rounded-[28px] border border-border px-8 py-10 text-center">
             <AvailabilityBadge />
             <p className="max-w-xl text-sm leading-7 text-muted-foreground">
-              Reach out directly by email or GitHub — I typically respond within 1 business day.
+              Reach out directly by email, WhatsApp or GitHub — I typically respond within 1 business day.
             </p>
           </div>
         </Reveal>
