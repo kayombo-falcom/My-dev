@@ -42,7 +42,9 @@ export function Hero() {
 
           <Reveal delay={0.2}>
             <p className="mt-6 max-w-xl text-base leading-8 text-muted-foreground md:text-lg">
-              I build websites, apps and Wi-Fi billing systems. I also design logos, posters and easy-to-use screens.
+              I turn ideas and business problems into working software, web applications and creative
+              designs. I handle the full project, from the first plan to the finished product, and I make
+              sure it is secure and easy to use.
             </p>
           </Reveal>
 

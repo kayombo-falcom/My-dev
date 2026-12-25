@@ -31,7 +31,7 @@ export function Footer() {
                 </span>
               </Link>
               <p className="mt-4 max-w-sm text-sm leading-7 text-muted-foreground">
-                I am a full-stack developer and graphic designer. I build websites, apps and Wi-Fi billing systems.
+                I am a full-stack developer and graphic designer. I design and build all kinds of software, from websites and apps to complete business systems.
               </p>
             </div>
 
