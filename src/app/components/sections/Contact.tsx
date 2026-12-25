@@ -32,9 +32,9 @@ const contactMethods = [
 
 const services = [
   { label: 'Network & Billing Systems', tone: 'primary' },
-  { label: 'Civic Tech', tone: 'secondary' },
+  { label: 'Public Service Apps', tone: 'secondary' },
   { label: 'Full-Stack Web Apps', tone: 'accent' },
-  { label: 'Design-to-Code', tone: 'primary' },
+  { label: 'Graphic & UI Design', tone: 'primary' },
 ] as const;
 
 export function Contact() {
@@ -48,8 +48,7 @@ export function Contact() {
               <div>
                 <h2 className="text-4xl font-semibold text-foreground md:text-5xl">Reach Me</h2>
                 <p className="mt-5 text-lg leading-8 text-muted-foreground">
-                  Open to freelance work and collaboration on network, billing and civic-tech
-                  projects, as well as web apps and brand design. Here's how to get in touch.
+                  I am open to freelance work and new projects, including websites, apps, Wi-Fi billing systems and graphic design. Here is how to contact me.
                 </p>
                 <div className="mt-5 flex flex-wrap gap-2">
                   {services.map(({ label, tone }) => (
@@ -93,7 +92,7 @@ export function Contact() {
           <div className="glass-panel flex flex-col items-center gap-3 rounded-[28px] border border-border px-8 py-10 text-center">
             <AvailabilityBadge />
             <p className="max-w-xl text-sm leading-7 text-muted-foreground">
-              Reach out directly by email, WhatsApp or GitHub — I typically respond within 1 business day.
+              Contact me by email, WhatsApp or GitHub. I usually reply within 1 business day.
             </p>
           </div>
         </Reveal>

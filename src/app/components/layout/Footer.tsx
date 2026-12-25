@@ -31,8 +31,7 @@ export function Footer() {
                 </span>
               </Link>
               <p className="mt-4 max-w-sm text-sm leading-7 text-muted-foreground">
-                Full-stack developer &amp; graphic designer building network, billing and civic-tech
-                systems, from the router to the UI.
+                I am a full-stack developer and graphic designer. I build websites, apps and Wi-Fi billing systems.
               </p>
             </div>
 
@@ -73,7 +72,7 @@ export function Footer() {
                 WhatsApp: {WHATSAPP_DISPLAY}
               </a>
               <p className="mt-4 text-sm leading-7 text-muted-foreground">
-                Open to freelance work and collaboration on network, billing and civic-tech projects.
+                I am open to freelance work and new projects.
               </p>
             </div>
           </div>

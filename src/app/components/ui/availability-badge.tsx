@@ -5,7 +5,7 @@ export function AvailabilityBadge() {
         <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-secondary opacity-75" />
         <span className="relative inline-flex h-2 w-2 rounded-full bg-secondary" />
       </span>
-      Available for select freelance work
+      Available for freelance work
     </span>
   );
 }

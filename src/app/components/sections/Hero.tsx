@@ -42,8 +42,7 @@ export function Hero() {
 
           <Reveal delay={0.2}>
             <p className="mt-6 max-w-xl text-base leading-8 text-muted-foreground md:text-lg">
-              I build network, billing and civic-tech systems, from the router to the UI, backed
-              by clean UI/UX and graphic design.
+              I build websites, apps and Wi-Fi billing systems. I also design logos, posters and easy-to-use screens.
             </p>
           </Reveal>
 
