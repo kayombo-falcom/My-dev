@@ -31,7 +31,7 @@ const contactMethods = [
 ];
 
 const services = [
-  { label: 'Network & Billing Systems', tone: 'primary' },
+  { label: 'Custom Software Systems', tone: 'primary' },
   { label: 'Public Service Apps', tone: 'secondary' },
   { label: 'Full-Stack Web Apps', tone: 'accent' },
   { label: 'Graphic & UI Design', tone: 'primary' },
@@ -48,7 +48,7 @@ export function Contact() {
               <div>
                 <h2 className="text-4xl font-semibold text-foreground md:text-5xl">Reach Me</h2>
                 <p className="mt-5 text-lg leading-8 text-muted-foreground">
-                  I am open to freelance work and new projects, including websites, apps, Wi-Fi billing systems and graphic design. Here is how to contact me.
+                  I am open to freelance work and new projects, including websites, apps, business systems and graphic design. Here is how to contact me.
                 </p>
                 <div className="mt-5 flex flex-wrap gap-2">
                   {services.map(({ label, tone }) => (

@@ -345,7 +345,7 @@ export function About() {
               <div>
                 <h2 className="text-4xl font-semibold text-foreground md:text-5xl">About Me</h2>
                 <p className="mt-5 text-base leading-8 text-muted-foreground md:text-lg">
-                  I am a full-stack developer and graphic designer. I build websites, apps and Wi-Fi billing systems.
+                  I am a full-stack developer and graphic designer. I design and build all kinds of software, from websites and apps to complete business systems.
                 </p>
                 <p className="mt-4 text-base leading-8 text-muted-foreground md:text-lg">
                   My goal is to make software that works well, is secure and is easy to use.
