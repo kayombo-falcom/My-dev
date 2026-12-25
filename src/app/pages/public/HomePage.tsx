@@ -74,7 +74,7 @@ export function HomePage() {
                   Featured Work
                 </h2>
                 <p className="mt-3 max-w-xl text-base leading-7 text-muted-foreground">
-                  A quick look at recent projects.
+                  Here are some of my recent projects.
                 </p>
               </div>
             </div>
@@ -112,7 +112,7 @@ export function HomePage() {
               label="Graphic Design"
               labelToneClass="text-accent"
               title="Visual & Brand Design"
-              description="Logo design, posters, banners, icons, and UI visuals crafted for clarity and brand consistency."
+              description="I design logos, posters, banners, icons and app screens that are clear and match your brand."
               tags={graphicDesignDisciplines}
               tagToneClass={toneClasses.accent}
             />

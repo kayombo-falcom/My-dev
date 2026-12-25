@@ -48,7 +48,7 @@ export const developmentProjects: DevProject[] = [
     category: 'development',
     title: 'NetWatch',
     description:
-      'LAN monitoring dashboard with live device discovery, nmap OS detection, Wi-Fi info, speed tests and DNS activity, backed by a Django REST API with JWT auth.',
+      'A dashboard that shows every device connected to your network. It also shows Wi-Fi details, internet speed and DNS activity.',
     image: netwatchLogo,
     imageBackground: 'white',
     tech: ['Next.js', 'Django REST', 'PostgreSQL', 'Docker'],
@@ -59,7 +59,7 @@ export const developmentProjects: DevProject[] = [
     category: 'development',
     title: 'NetBilling',
     description:
-      'Wi-Fi hotspot billing platform: internet packages, mobile-money payments, and MikroTik + FreeRADIUS integration for user access control.',
+      'A system for selling Wi-Fi internet packages. Customers pay with mobile money, and the system controls who can connect using MikroTik and FreeRADIUS.',
     tech: ['Next.js', 'NestJS', 'PostgreSQL', 'Redis'],
     isPrivate: true,
   },
@@ -68,7 +68,7 @@ export const developmentProjects: DevProject[] = [
     category: 'development',
     title: 'Wajibika Kidigitali',
     description:
-      'AI civic assistant demo that explains public budgets, CAG audits and anti-corruption information in Kiswahili and English, over web, WhatsApp, USSD and SMS.',
+      'A demo AI assistant that explains public budgets, government audit (CAG) reports and anti-corruption information in simple Kiswahili and English. It covers web, WhatsApp, USSD and SMS.',
     image: wajibikaPreview,
     tech: ['HTML', 'JavaScript', 'Civic Tech'],
     demo: 'https://kayombo-falcom.github.io/wajibika-kidigitali-AI-demo/',
@@ -79,7 +79,7 @@ export const developmentProjects: DevProject[] = [
     category: 'development',
     title: 'KayCast',
     description:
-      'Windows desktop app for live TV from around the world: browse channels by country, with a live player that falls back automatically between streams.',
+      'A Windows app for watching live TV from around the world. You can browse channels by country, and if one stream fails, the app tries another.',
     image: kaycastLogo,
     imageBackground: 'white',
     tech: ['Flutter', 'Dart', 'media_kit', 'SQLite'],
@@ -90,7 +90,7 @@ export const developmentProjects: DevProject[] = [
     category: 'development',
     title: 'KayFlix',
     description:
-      'Windows app to search, download and stream free public-domain movies: watch while it downloads, queue several downloads, and inspect any torrent with a built-in risk report.',
+      'A Windows app for finding, downloading and watching free public-domain movies. You can watch a movie while it downloads, and check a torrent for risks first.',
     image: kayflixIcon,
     imageBackground: 'white',
     tech: ['Flutter', 'Dart', 'libtorrent', 'media_kit'],

@@ -50,13 +50,13 @@ const education = [
     institute: 'Institute of Accountancy Arusha',
     program: 'Bachelor of Science in Cyber Security',
     studied:
-      'Built a strong foundation in cyber security, digital protection, and safe technology practices through academic study and practical learning.',
+      'I learned how to protect systems and data, and how to use technology safely, through classes and practical work.',
   },
   {
     institute: 'IT Knowledge Hub Tanzania',
     program: 'Software Engineering',
     studied:
-      'Developed software engineering skills through hands-on projects, modern development tools, and practical implementation work.',
+      'I learned software engineering by building real projects with modern tools.',
   },
 ];
 
@@ -215,41 +215,41 @@ const experiences = [
     organization: 'Quadraat Global Software House',
     period: 'May 2026 - Present',
     description:
-      'Developing and maintaining web applications, working across frontend and backend to deliver features that are functional, well-structured, and aligned with project requirements.',
+      'I build and maintain web applications. I work on both the frontend and the backend to deliver the features each project needs.',
   },
   {
     title: 'Junior Software Developer',
     organization: 'IT Knowledge Hub',
     period: 'Nov 2025 - Apr 2026',
     description:
-      'Built responsive web applications using Next.js, developed APIs with Django, and worked with PostgreSQL databases, with focus on clean code, performance, and secure authentication.',
+      'I built web applications with Next.js, APIs with Django, and PostgreSQL databases. I focused on clean code, speed and secure login.',
   },
   {
     title: 'Graphics Designer',
     organization: 'IT Knowledge Hub',
     period: 'Dec 2025',
     description:
-      'Designed logos, banners, and marketing materials while maintaining brand consistency and creating clear, engaging visuals for campaigns.',
+      'I designed logos, banners and marketing materials that were clear and matched the brand.',
   },
   {
     title: 'Graphics Designer',
     organization: 'Trust Microfinance Company Limited',
     period: 'Sep 2024 - Sep 2025',
     description:
-      'Created digital and print designs that supported branding and communication, and worked with teams to produce promotional content.',
+      'I created digital and print designs for the company, and worked with teams to make promotional content.',
   },
   {
     title: 'IT Support Trainee',
     organization: 'TANESCO',
     period: '2021 - 2022',
     description:
-      'Assisted with network setup, maintenance, and troubleshooting, and supported stable and secure system operations.',
+      'I helped set up, maintain and fix networks, and helped keep systems stable and secure.',
   },
 ];
 
 const goals = [
-  'To design and build secure, reliable, and user-friendly digital solutions that combine strong technical foundations with clear, effective design.',
-  'To keep growing as a developer by writing clean, maintainable code and contributing to projects that create real value for users and teams.',
+  'I want to build software that is secure, reliable, well designed and easy to use.',
+  'I want to keep growing as a developer and work on projects that really help people.',
 ];
 
 function CardHeading({
@@ -345,12 +345,10 @@ export function About() {
               <div>
                 <h2 className="text-4xl font-semibold text-foreground md:text-5xl">About Me</h2>
                 <p className="mt-5 text-base leading-8 text-muted-foreground md:text-lg">
-                  Full-stack developer and graphic designer building network, billing and civic-tech
-                  systems, from the router to the UI.
+                  I am a full-stack developer and graphic designer. I build websites, apps and Wi-Fi billing systems.
                 </p>
                 <p className="mt-4 text-base leading-8 text-muted-foreground md:text-lg">
-                  I combine development, design, and security awareness to deliver applications
-                  that are functional, secure, and easy to use.
+                  My goal is to make software that works well, is secure and is easy to use.
                 </p>
               </div>
             </div>
@@ -365,17 +363,10 @@ export function About() {
                 Software Developer, Graphic Designer, and Security Awareness Specialist
               </h3>
               <p className="mt-5 text-pretty text-base leading-8 text-muted-foreground md:text-lg">
-                I combine full-stack development, visual design, and cybersecurity to build
-                digital solutions that are functional, intuitive, and secure. I work across both
-                frontend and backend development, with a strong focus on clean architecture,
-                performance, usability, and responsive design.
+                I work on both the frontend and the backend of an application. I write clean code and build pages that load fast and work well on phones, tablets and computers.
               </p>
               <p className="mt-4 text-pretty text-base leading-8 text-muted-foreground md:text-lg">
-                I also apply visual and UI/UX principles to create interfaces that are modern,
-                consistent, and easy to navigate. With a cybersecurity mindset, I consider
-                security and best practices throughout the development process, helping create
-                solutions that are not only visually engaging but also reliable, scalable, and
-                user-focused.
+                My design skills help me create screens that look modern and are easy to use. I also studied cyber security, so I think about security at every step of a project.
               </p>
             </div>
           </div>
@@ -427,7 +418,7 @@ export function About() {
                   icon={GraduationCap}
                   tone="primary"
                   title="Education"
-                  description="Academic and practical training that supports my work in cyber security and software development."
+                  description="Where I studied cyber security and software development."
                 />
 
                 <div className="mt-6 space-y-4">
@@ -462,7 +453,7 @@ export function About() {
                   icon={Lightbulb}
                   tone="secondary"
                   title="Skills"
-                  description="What I can build and deliver, grouped by area."
+                  description="What I can do in each area."
                 />
 
                 <div className="mt-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
@@ -492,7 +483,7 @@ export function About() {
                 icon={Hammer}
                 tone="accent"
                 title="Tools"
-                description="Everything in my stack, grouped the same way as my GitHub profile."
+                description="The tools I use in my work. Select one to learn more."
               />
 
               <div className="mt-6 space-y-8">
@@ -525,7 +516,7 @@ export function About() {
                 icon={Target}
                 tone="primary"
                 title="Goals"
-                description="The direction I am continuing to build toward in my career and work."
+                description="What I want to achieve in my career."
               />
 
               <div className="mt-6 grid gap-4 md:grid-cols-2">

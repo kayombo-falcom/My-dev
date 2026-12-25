@@ -16,7 +16,7 @@ export function Projects() {
                   Featured Work
                 </h2>
                 <p className="mt-5 text-base leading-8 text-muted-foreground md:text-lg">
-                  Selected work across software development and graphic design.
+                  Here are some of my software and graphic design projects.
                 </p>
               </div>
             </div>
@@ -44,7 +44,7 @@ export function Projects() {
               Graphic Design
             </h3>
             <p className="mt-3 max-w-2xl text-sm leading-7 text-muted-foreground">
-              A closer look at poster and artwork design work.
+              Here are some of the posters, logos and artwork I have designed.
             </p>
           </Reveal>
           <Reveal delay={0.06} className="mt-6">
